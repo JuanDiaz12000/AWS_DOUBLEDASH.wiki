@@ -1,0 +1,54 @@
+### Procesos de Inicio:
+- Select project manager
+- Divide large projects into phases
+- Identify stakeholders
+- Document business need
+- Determine project objectives
+- Document assumptions and constraints
+- Develop project charter
+- Develop preliminary project scope statement
+### Procesos de Planeación:
+- Determine how you will do planning - part of management plans
+- Create project scope statement
+- Determine team
+- Create WBS and WBS dictionary
+- Create activity list
+- Create network diagram
+- Estimate resource requirements
+- Estimate time and cost
+- Determine critical path
+- Develop schedule
+- Develop budget
+- Determine quality, standards, processes and metrics
+- Determine roles and responsibilities
+-Determine communications requirements
+- Risk identification, qualitative and quantitative risk analysis and response planning
+- Iterations - go back
+- Prepare procurement documents
+- Finalize the “how to execute and control” aspects of all management plans
+- Develop final PM plan and performance measurement baselines
+- Hold kickoff meeting
+### Procesos de Ejecución:
+- Acquire final team
+- Execute the PM plan
+- Work to produce product scope
+- Implement approved changes, defect repair, preventive and corrective actions.
+- Follow processes
+- Hold progress meetings
+- Select Sellers
+### Procesos de Monitoreo y Control:
+- Measure against the performance measurement baselines
+- Measure according to the management plans
+- Configuration management
+- Recommend changes defect repair, preventive and corrective actions
+- Approve changes, defect repair, preventive and corrective actions
+- Risk audits
+- Use issue logs
+- Report on performance
+### Procesos de Cierre:
+- Complete contract closure
+- Confirm work is done to requirements
+- Gain formal acceptance of the product
+- Final performance reporting
+- Update lessons learned knowledge base
+- Hand off completed product
