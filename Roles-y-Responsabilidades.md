@@ -12,6 +12,7 @@
 - Daniel Yamamoto
 - Leonardo Morales
 - Héctor Noyola
+  
   Los diseñadores se encargan de la parte gráfica del proyecto, seleccionan elementos como font, paleta de colores, imágenes, etc. 
 
 ### Diseñadores
