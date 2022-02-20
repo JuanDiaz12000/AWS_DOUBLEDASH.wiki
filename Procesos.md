@@ -17,26 +17,28 @@
 
 “Aquellos procesos requeridos para establecer el alcance del proyecto, refinar los objetivos y definir el curso de acción necesario para alcanzar los objetivos para cuyo logro se emprendió el proyecto.” (Project Management Institute, 2008)
 
-- Determine how you will do planning - part of management plans
-- Create project scope statement
-- Determine team
-- Create WBS and WBS dictionary
-- Create activity list
-- Create network diagram
-- Estimate resource requirements
-- Estimate time and cost
-- Determine critical path
-- Develop schedule
-- Develop budget
-- Determine quality, standards, processes and metrics
-- Determine roles and responsibilities
--Determine communications requirements
-- Risk identification, qualitative and quantitative risk analysis and response planning
-- Iterations - go back
-- Prepare procurement documents
-- Finalize the “how to execute and control” aspects of all management plans
-- Develop final PM plan and performance measurement baselines
-- Hold kickoff meeting
+| Procesos de Planeación | Descripción |
+|------------------- | ----------- |
+| Determine how you will do planning - part of management plans| La PMO analizará detalladamente la forma en que se realizarán cada una de las etapas del proyecto, así como también la forma en la que se subdividirán las tareas de cada entrega. |
+| Create project scope statement | La PMO al analizar cada una de las etapas estimará un alcance adecuado que permita un progreso constante. |
+| Determine team | Se tomarán en cuenta las habilidades de los miembros del equipo para determinar cuáles roles tendrá cada uno.  |
+| Create WBS and WBS dictionary | La PMO desarrollará el documento WBS (Work Breakdown Structure) y el diccionario WBS los cuales servirán como herramientas que nos ayudará a realizar una organización jerárquica para el desarrollo del proyecto. |
+| Create activity list | Creando una lista de actividades, la PMO podrá designar de manera correcta a las personas indicadas para cada tarea, logrando así que se lleven a cabo en menos tiempo las tareas asignadas y con la mejor calidad posible. |
+| Create network diagram | Se creará un pequeño diagrama representando el funcionamiento del sistema en conexión a un servidor externo y a los dispositivos finales. |
+| Estimate resource requirements | La PMO analizará la cantidad de créditos que se ocuparán al utilizar las herramientas de AWS, así como también el tiempo que ocupará cada integrante del equipo en el proyecto. |
+| Estimate time and cost | La PMO analizará cuánto tiempo tomará cada una de las fases del proyecto, y una estimación de los créditos para desarrollarlas. |
+| Determine critical path | La PMO analizará de forma detallada todas las tareas que serán necesarias cumplir para lograr alcanzar los objetivos. |
+| Develop schedule | La PMO establecerá un calendario de las fases del proyecto que se deberán realizar y los tiempos máximos de entrega.|
+| Develop budget | La PMO recibirá un límite de créditos por parte del cliente para poder crear el sistema. |
+| Determine quality, standards, processes and metrics | La PMO determinó que para mantener un software de calidad se utilizará el estándar IEEE 830 para los requerimientos de software. |
+| Determine roles and responsibilities | La PMO determinó que todos los integrantes del equipo realizaremos los mismo roles y responsabilidades, sin embargo, cuando se delegue una tarea algún integrante del equipo es responsabilidad de dicha persona cumplirla en tiempo y forma. |
+| Determine communications requirements | La PMO analizará qué se debe llevar a cabo para poder tener comunicación con el cliente y tener su aprobación. |
+| Risk identification, qualitative and quantitative risk analysis and response planning | La PMO analizará todas las posibles amenazas y riesgos que puedan ocurrir durante cada una de las etapas del proyecto, así como también la forma de mitigar y/o disminuir en gran medida cada una de ellas. |
+| Iterations - go back | La PMO deberá analizar detalladamente cada etapa del proyecto y las subtareas que la conforman de esta forma se considera que si alguna de ellas falla durante la etapa actual, no será de forma crítica debido a que solamente será necesario regresar a la subtarea anterior y reestructurar la subtarea que falló. |
+| Prepare procurement documents | El PMO analizará de forma detallada cuáles son las mejores y adecuadas herramientas para el desarrollo del proyecto, justificando la utilización de cada una de ellas. |
+| Finalize the “how to execute and control” aspects of all management plans | La PMO concluirá con todos los planes de seguimiento y ejecución para el desarrollo de la solución. |
+| Develop final PM plan and performance measurement baselines | El equipo analizará y determinará medidas base que se consideren importante para medir el rendimiento del software, además se realizará un plan de trabajo que contemple todas las fechas claves y entregables, buscando que el equipo pueda trabajar de manera organizada y pueda cumplir con el critical path. |
+| Hold kickoff meeting | Una vez que se han llevado a cabo todos procesos de planeación la PMO llevará a cabo la primera junta para dar paso a los procesos de ejecución y empezar así la etapa de desarrollo del proyecto. |
 
 
 ## Procesos de Ejecución:
