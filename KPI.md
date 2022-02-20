@@ -1,5 +1,4 @@
-## Algunos de los KPIs que se creemos que son importantes y se estarán reportando a nuestro cliente de la ejecución del proyecto son los siguientes:
-
+## KPIs que la PMO ha identificado como vitales
 
 | KPI | Descripción|
 |-----|------|
