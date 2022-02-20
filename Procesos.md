@@ -4,7 +4,7 @@
 
 - Select project manager: La PMO seleccionará a un integrante como gerente del proyecto, quien estará en comunicación constante con el cliente. 
 - Divide large projects into phases: El desarrollo del proyecto se dividirá en grandes áreas diferentes bien definidas: planeación y levantamiento de requerimientos, diseño, desarrollo, pruebas y mantenimiento.   
-- Identify stakeholders
+- Identify stakeholders: La PMO se encargará de identificar a todos los actores interesados en el desarrollo y uso de la solución al problema para así saber en qué medida estarán involucrados tanto en el desarrollo como en el uso de la solución.
 - Document business need: (Entregable) La PMO desarrollará el documento SRS apegándose al estándar establecido.  
 - Determine project objectives: La PMO analizará la problemática del proyecto y determinará los objetivos de cada fase. 
 Document assumptions and constraints: Tomando en cuenta el documento inicial entregado por Amazon y las juntas vía zoom, el equipo identificará los requisitos y restricciones necesarias para el desarrollo del proyecto.
