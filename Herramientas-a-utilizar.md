@@ -11,3 +11,8 @@ Las herramientas y procesos que se utilizarán en la oficina son:
 - Google Docs: Herramienta donde se realizan los documentos de manera colaborativa, tanto para la documentación formal del proyecto como para los reportes de la PMO. 
 
 - Visual Paradigm: Herramienta donde se realizarán los diferentes diagramas que ayudarán al desarrollo del proyecto.
+
+| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
