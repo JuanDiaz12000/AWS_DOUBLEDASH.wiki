@@ -1,4 +1,7 @@
 ### Procesos de Inicio:
+
+“Aquellos procesos realizados para definir un nuevo proyecto o una nueva fase de proyecto existente al obtener la autorización para el proyecto o la fase” (Project Management Institute, 2008)
+
 - Select project manager
 - Divide large projects into phases
 - Identify stakeholders
@@ -8,6 +11,9 @@
 - Develop project charter
 - Develop preliminary project scope statement
 ### Procesos de Planeación:
+
+“Aquellos procesos requeridos para establecer el alcance del proyecto, refinar los objetivos y definir el curso de acción necesario para alcanzar los objetivos para cuyo logro se emprendió el proyecto.” (Project Management Institute, 2008)
+
 - Determine how you will do planning - part of management plans
 - Create project scope statement
 - Determine team
@@ -28,7 +34,12 @@
 - Finalize the “how to execute and control” aspects of all management plans
 - Develop final PM plan and performance measurement baselines
 - Hold kickoff meeting
+
+
 ### Procesos de Ejecución:
+
+“Aquellos procesos realizados para completar el trabajo definido en el plan para la dirección del proyecto a fin de cumplir con las especificaciones del mismo.” (Project Management Institute, 2008)
+
 - Acquire final team
 - Execute the PM plan
 - Work to produce product scope
@@ -37,6 +48,9 @@
 - Hold progress meetings
 - Select Sellers
 ### Procesos de Monitoreo y Control:
+
+“Aquellos procesos requeridos para dar seguimiento, analizar y regular el progreso y el desempeño del proyecto, para identificar áreas en las que el plan requiera cambios y para iniciar los cambios correspondientes.” (Project Management Institute, 2008)
+
 - Measure against the performance measurement baselines
 - Measure according to the management plans
 - Configuration management
