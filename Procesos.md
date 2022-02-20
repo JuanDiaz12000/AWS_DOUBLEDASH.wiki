@@ -67,6 +67,7 @@
 “Aquellos procesos realizados para finalizar todas las actividades a través de todos los grupos de procesos, a fin de cerrar formalmente el proyecto o una fase del mismo.” (Project Management Institute, 2008)
 
 | Procesos de Cierre | Descripción |
+
 | ------------------ | ----------- |
 | Complete contract closure | La PMO revisará detalladamente el contrato previamente pactado con el cliente para asegurarse de que se ha cumplido completamente con todo lo acordado en este. |
 | Confirm work is done to requirements | La PMO regresará al documento de levantamiento de requerimientos para asegurarse de cumplir con todas las funcionalidades y restricciones establecidas en este. |
