@@ -1,4 +1,4 @@
-### Procesos de Inicio:
+## Procesos de Inicio:
 
 “Aquellos procesos realizados para definir un nuevo proyecto o una nueva fase de proyecto existente al obtener la autorización para el proyecto o la fase” (Project Management Institute, 2008)
 
@@ -13,7 +13,7 @@
 | Develop project charter | Se desarrollará el documento donde se integré toda la información clave del proyecto. La PMO utilizará la información proporcionada por el cliente para la realización del documento. |
 | Develop preliminary project scope statement | La PMO empezará con el elaboramiento del IEEE830 con la información recabada sobre los requerimientos y expectativas del proyecto para así poder establecer un plan de trabajo. |
 
-### Procesos de Planeación:
+## Procesos de Planeación:
 
 “Aquellos procesos requeridos para establecer el alcance del proyecto, refinar los objetivos y definir el curso de acción necesario para alcanzar los objetivos para cuyo logro se emprendió el proyecto.” (Project Management Institute, 2008)
 
@@ -39,22 +39,25 @@
 - Hold kickoff meeting
 
 
-### Procesos de Ejecución:
+## Procesos de Ejecución:
 
 “Aquellos procesos realizados para completar el trabajo definido en el plan para la dirección del proyecto a fin de cumplir con las especificaciones del mismo.” (Project Management Institute, 2008)
 
-- Acquire final team
-- Execute the PM plan
-- Work to produce product scope
-- Implement approved changes, defect repair, preventive and corrective actions.
-- Follow processes
-- Hold progress meetings
-- Select Sellers
-### Procesos de Monitoreo y Control:
+| Procesos de Ejecución | Descripción |
+|------------------- | ----------- |
+| Acquire final team | La PMO determinará los roles y responsabilidades de cada miembro del equipo y cada uno de ellos empezará a trabajar en su parte del proyecto. |
+| Execute the PM plan | La PMO analizará el plan entregado por el gerente del proyecto y se preocupará por apegarse a él y llevarlo a cabo.  |
+| Work to produce product scope | Todos los integrantes de la PMO trabajarán en las actividades que les han sido asignadas. |
+| Implement approved changes, defect repair, preventive and corrective actions | La PMO analizará y reportará en los cambios, errores y acciones preventivas y correctivas para después en la solución que se entregará.  |
+| Follow processes | Analizando la planeación del proyecto, el equipo revisará las fechas y los procesos necesarios para cada etapa y los llevará a cabo.  |
+| Hold progress meetings | La PMO llevará a cabo sesiones de seguimiento para identificar el estado de desarrollo de la solución y qué acciones deben ejecutarse para corregir el curso (en caso de que haya un problema) o en dado caso continuar con el buen desempeño de desarrollo. |
+| Select Sellers | En este caso ya ha sido dado por el curso y será Amazon Connect. |
 
 “Aquellos procesos requeridos para dar seguimiento, analizar y regular el progreso y el desempeño del proyecto, para identificar áreas en las que el plan requiera cambios y para iniciar los cambios correspondientes.” (Project Management Institute, 2008)
 
-| Procesos de Inicio | Descripción |
+## Procesos de Monitoreo y Control
+
+| Procesos de Monitoreo y Control | Descripción |
 |------------------- | ----------- |
 | Measure against the performance measurement baselines | La PMO realizará un seguimiento de cómo funciona el sistema completo en distintos ambientes después de haber cumplido con los requerimientos funcionales. |
 | Measure according to the management plans | Se realizará un análisis de cómo se llevó a cabo el desarrollo del proyecto en comparación a lo planeado, con la finalidad de encontrar áreas de oportunidades y actividades que resultaron clave para el éxito del proyecto. |
@@ -65,7 +68,7 @@
 | Use issue logs | La PMO manejará reportes de problemas para el mantenimiento y mejora del sistema. |
 | Report on performance | La PMO reportará como ha funcionado el sistema en su totalidad. |
 
-### Procesos de Cierre:
+## Procesos de Cierre:
 
 “Aquellos procesos realizados para finalizar todas las actividades a través de todos los grupos de procesos, a fin de cerrar formalmente el proyecto o una fase del mismo.” (Project Management Institute, 2008)
 
