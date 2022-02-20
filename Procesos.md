@@ -66,4 +66,11 @@
 
 “Aquellos procesos realizados para finalizar todas las actividades a través de todos los grupos de procesos, a fin de cerrar formalmente el proyecto o una fase del mismo.” (Project Management Institute, 2008)
 
-
+| Procesos de Cierre | Descripción |
+| ------------------ | ----------- |
+| Complete contract closure | La PMO revisará detalladamente el contrato previamente pactado con el cliente para asegurarse de que se ha cumplido completamente con todo lo acordado en este. |
+| Confirm work is done to requirements | La PMO regresará al documento de levantamiento de requerimientos para asegurarse de cumplir con todas las funcionalidades y restricciones establecidas en este. |
+| Gain formal acceptance of the product | La PMO esperará la aprobación y retroalimentación por parte del equipo docente y el cliente. |
+| Final performance reporting | La PMO analizará el desempeño del producto por entregar y basado en este realizará un documento reportando detalladamente su funcionamiento. |
+| Update lessons learned knowledge base | La PMO llevará un control de lecciones aprendidas durante el desarrollo del proyecto para poder actualizar la base de conocimiento. |
+| Hand off completed product | La PMO se apagará a la planeación del proyecto previamente desarrollada para poder completar y entregar el producto final.  |
