@@ -1,8 +1,4 @@
 ### Procesos de Inicio:
-
-“Aquellos procesos realizados para finalizar todas las actividades a través de todos los grupos de procesos, a fin de cerrar formalmente el proyecto o una fase del mismo.” (Project Management Institute, 2008)
-
-
 - Select project manager
 - Divide large projects into phases
 - Identify stakeholders
@@ -50,6 +46,9 @@
 - Use issue logs
 - Report on performance
 ### Procesos de Cierre:
+
+“Aquellos procesos realizados para finalizar todas las actividades a través de todos los grupos de procesos, a fin de cerrar formalmente el proyecto o una fase del mismo.” (Project Management Institute, 2008)
+
 - Complete contract closure: La PMO revisará detalladamente el contrato previamente pactado con el cliente para asegurarse de que se ha cumplido completamente con todo lo acordado en este. 
 - Confirm work is done to requirements: La PMO regresará al documento de levantamiento de requerimientos para asegurarse de cumplir con todas las funcionalidades y restricciones establecidas en este.
 - Gain formal acceptance of the product: La PMO esperará la aprobación y retroalimentación por parte del equipo docente y el cliente. 
