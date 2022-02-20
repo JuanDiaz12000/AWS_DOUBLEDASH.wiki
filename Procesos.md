@@ -1,4 +1,4 @@
-## Procesos de Inicio:
+## Procesos de Inicio
 
 “Aquellos procesos realizados para definir un nuevo proyecto o una nueva fase de proyecto existente al obtener la autorización para el proyecto o la fase” (Project Management Institute, 2008).
 
@@ -13,7 +13,7 @@
 | Develop project charter | Se desarrollará el documento donde se integré toda la información clave del proyecto. La PMO utilizará la información proporcionada por el cliente para la realización del documento. |
 | Develop preliminary project scope statement | La PMO empezará con el elaboramiento del IEEE830 con la información recabada sobre los requerimientos y expectativas del proyecto para así poder establecer un plan de trabajo. |
 
-## Procesos de Planeación:
+## Procesos de Planeación
 
 “Aquellos procesos requeridos para establecer el alcance del proyecto, refinar los objetivos y definir el curso de acción necesario para alcanzar los objetivos para cuyo logro se emprendió el proyecto.” (Project Management Institute, 2008).
 
@@ -41,7 +41,7 @@
 | Hold kickoff meeting | Una vez que se han llevado a cabo todos procesos de planeación la PMO llevará a cabo la primera junta para dar paso a los procesos de ejecución y empezar así la etapa de desarrollo del proyecto. |
 
 
-## Procesos de Ejecución:
+## Procesos de Ejecución
 
 “Aquellos procesos realizados para completar el trabajo definido en el plan para la dirección del proyecto a fin de cumplir con las especificaciones del mismo.” (Project Management Institute, 2008).
 
@@ -70,7 +70,7 @@
 | Use issue logs | La PMO manejará reportes de problemas para el mantenimiento y mejora del sistema. |
 | Report on performance | La PMO reportará como ha funcionado el sistema en su totalidad. |
 
-## Procesos de Cierre:
+## Procesos de Cierre
 
 “Aquellos procesos realizados para finalizar todas las actividades a través de todos los grupos de procesos, a fin de cerrar formalmente el proyecto o una fase del mismo.” (Project Management Institute, 2008).
 
