@@ -14,16 +14,7 @@
 | Develop preliminary project scope statement | La PMO empezará con el elaboramiento del IEEE830 con la información recabada sobre los requerimientos y expectativas del proyecto para así poder establecer un plan de trabajo. |
 
 ### Procesos de Planeación:
-| Procesos de Inicio | Descripción |
-|------------------- | ----------- |
-| Select project manager | La PMO seleccionará a un integrante como gerente del proyecto, quien estará en comunicación constante con el cliente. |
-| Divide large projects into phase | El desarrollo del proyecto se dividirá en grandes áreas diferentes bien definidas: planeación y levantamiento de requerimientos, diseño, desarrollo, pruebas y mantenimiento. |
-| Identify stakeholders | La PMO se encargará de identificar a todos los actores interesados en el desarrollo y uso de la solución al problema para así saber en qué medida estarán involucrados tanto en el desarrollo como en el uso de la solución. |
-| Document business need | La PMO desarrollará el documento SRS apegándose al estándar establecido. |
-| Determine project objectives | La PMO analizará la problemática del proyecto y determinará los objetivos de cada fase. |
-| Document assumptions and constraints | Tomando en cuenta el documento inicial entregado por Amazon y las juntas vía zoom, el equipo identificará los requisitos y restricciones necesarias para el desarrollo del proyecto. |
-| Develop project charter | Se desarrollará el documento donde se integré toda la información clave del proyecto. La PMO utilizará la información proporcionada por el cliente para la realización del documento. |
-| Develop preliminary project scope statement | La PMO empezará con el elaboramiento del IEEE830 con la información recabada sobre los requerimientos y expectativas del proyecto para así poder establecer un plan de trabajo. |
+
 “Aquellos procesos requeridos para establecer el alcance del proyecto, refinar los objetivos y definir el curso de acción necesario para alcanzar los objetivos para cuyo logro se emprendió el proyecto.” (Project Management Institute, 2008)
 
 - Determine how you will do planning - part of management plans
