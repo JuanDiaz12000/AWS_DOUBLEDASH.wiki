@@ -54,14 +54,17 @@
 
 “Aquellos procesos requeridos para dar seguimiento, analizar y regular el progreso y el desempeño del proyecto, para identificar áreas en las que el plan requiera cambios y para iniciar los cambios correspondientes.” (Project Management Institute, 2008)
 
-- Measure against the performance measurement baselines
-- Measure according to the management plans
-- Configuration management
-- Recommend changes defect repair, preventive and corrective actions
-- Approve changes, defect repair, preventive and corrective actions
-- Risk audits
-- Use issue logs
-- Report on performance
+| Procesos de Inicio | Descripción |
+|------------------- | ----------- |
+| Measure against the performance measurement baselines | La PMO realizará un seguimiento de cómo funciona el sistema completo en distintos ambientes después de haber cumplido con los requerimientos funcionales. |
+| Measure according to the management plans | Se realizará un análisis de cómo se llevó a cabo el desarrollo del proyecto en comparación a lo planeado, con la finalidad de encontrar áreas de oportunidades y actividades que resultaron clave para el éxito del proyecto. |
+| Configuration management | Se establecerá un marco de qué atributos deberán mantenerse a lo largo de la vida útil del sistema. |
+| Recommend changes defect repair, preventive and corrective actions | La PMO revisará áreas de oportunidad en el proyecto para futuras mejoras y optimizaciones. |
+| Approve changes, defect repair, preventive and corrective actions | Una vez teniendo los cambios propuestos, se seleccionarán aquellos de mayor relevancia para implementar.  |
+| Risk audits | La PMO analizará los puntos de riesgo que podrían hacer que el sistema tenga fallos o un funcionamiento no esperado. |
+| Use issue logs | La PMO manejará reportes de problemas para el mantenimiento y mejora del sistema. |
+| Report on performance | La PMO reportará como ha funcionado el sistema en su totalidad. |
+
 ### Procesos de Cierre:
 
 “Aquellos procesos realizados para finalizar todas las actividades a través de todos los grupos de procesos, a fin de cerrar formalmente el proyecto o una fase del mismo.” (Project Management Institute, 2008)
