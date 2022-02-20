@@ -3,6 +3,7 @@
 “Aquellos procesos realizados para definir un nuevo proyecto o una nueva fase de proyecto existente al obtener la autorización para el proyecto o la fase” (Project Management Institute, 2008)
 
 | Procesos de Inicio | Descripción |
+
 |------------------- | ----------- |
 | Select project manager | La PMO seleccionará a un integrante como gerente del proyecto, quien estará en comunicación constante con el cliente. |
 | Divide large projects into phase | El desarrollo del proyecto se dividirá en grandes áreas diferentes bien definidas: planeación y levantamiento de requerimientos, diseño, desarrollo, pruebas y mantenimiento. |
