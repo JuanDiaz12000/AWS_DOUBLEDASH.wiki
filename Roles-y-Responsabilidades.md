@@ -1,7 +1,7 @@
 ## Roles y responsabilidades de la Oficina PMO:
 
 ### Líder de proyecto:
-- Juan Díaz
+- Annya Verduzco
 
   El líder de proyecto será el encargado de guiar el camino del desarrollo del proyecto y asegurarse de que el avance de este es correcto y está a tiempo según el plan que se ha desarrollado. Además dará claridad a los objetivos. 
 
