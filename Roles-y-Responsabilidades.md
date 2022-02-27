@@ -21,13 +21,38 @@
 
   Están en constante contacto con la documentación para asegurarse que los requerimientos se estén cumpliendo.
 
-
-
-### Diseñadores
+### Diseñadores:
 - Annya Verduzco 
 - Juan Díaz 
 - Daniel Yamamoto
 - Leonardo Morales
 - Héctor Noyola
 
-  Los diseñadores se encargan de la parte gráfica del proyecto, seleccionan elementos como font, paleta de colores, imágenes, etc. 
+  Los diseñadores se encargan de la parte gráfica del proyecto, seleccionan elementos como font, paleta de colores, imágenes, etc.
+
+### Control de cambios:
+- Annya Verduzco 
+- Juan Díaz 
+- Daniel Yamamoto
+- Leonardo Morales
+- Héctor Noyola
+
+  Todos los integrantes del equipo podrán modificar tanto la documentación como el código, siempre y cuando se le notifique al resto del equipo de dichos cambios.
+
+### Riesgos:
+- Annya Verduzco 
+- Juan Díaz 
+- Daniel Yamamoto
+- Leonardo Morales
+- Héctor Noyola
+
+  Todos los integrantes del equipo podrán modificar tanto la documentación como el código, siempre y cuando se le notifique al resto del equipo de dichos cambios.
+
+### Revisión de estándares:
+- Annya Verduzco 
+- Juan Díaz 
+- Daniel Yamamoto
+- Leonardo Morales
+- Héctor Noyola
+
+  Todos los integrantes del equipo podrán modificar tanto la documentación como el código, siempre y cuando se le notifique al resto del equipo de dichos cambios.
