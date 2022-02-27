@@ -50,9 +50,5 @@
 
 ### Revisión de estándares:
 - Annya Verduzco 
-- Juan Díaz 
-- Daniel Yamamoto
-- Leonardo Morales
-- Héctor Noyola
 
-  Todos los integrantes del equipo podrán modificar tanto la documentación como el código, siempre y cuando se le notifique al resto del equipo de dichos cambios.
+  La Project Manager será responsable de revisar que todos los integrantes del equipo sigan los alineamientos previamente establecidos, sin embargo, también es responsabilidad del equipo seguir dichos alimeamientos o preguntar al PM si tiene dudas sobre alguno de ellos.
