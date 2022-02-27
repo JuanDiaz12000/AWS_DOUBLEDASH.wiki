@@ -8,7 +8,7 @@
 ### Project Manager:
 - Annya Verduzco
   
-  Tiene contacto inmediato con el cliente y se encarga de comunicarlo al resto del equipo. 
+  Tiene contacto inmediato con los profesores quienes a su vez tienen contacto directo con el cliente; además se encarga de comunicar al resto del equipo los detalles vistos en las juntas con los profesores. 
 
 ### Desarrolladores: 
 - Annya Verduzco 
