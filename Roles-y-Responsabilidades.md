@@ -47,4 +47,4 @@
 ### Revisión de estándares:
 - Annya Verduzco 
 
-  La Project Manager será responsable de revisar que todos los integrantes del equipo sigan los alineamientos previamente establecidos, sin embargo, también es responsabilidad del equipo seguir dichos alimeamientos o preguntar al PM si tiene dudas sobre alguno de ellos.
+  La Project Manager será responsable de revisar que todos los integrantes del equipo sigan los lineamientos previamente establecidos, sin embargo, también es responsabilidad del equipo seguir dichos limeamientos o preguntar al PM si tiene dudas sobre alguno de ellos.
