@@ -1,3 +1,4 @@
 ## La Visión de la Oficina "Los Planificadores Double Dash"
 
-Un mundo donde los productos de software de calidad continúen contribuyendo a un desarrollo sustentable y con mayor cantidad de oportunidades de crecimiento. 
+Ofrecer soluciones a través de software que ayuden a mejorar el desempeño continuo de los departamentos de soporte al cliente en aquellas empresas en las que su punto de enfoque es el cliente. 
+
