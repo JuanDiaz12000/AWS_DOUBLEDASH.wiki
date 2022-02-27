@@ -39,14 +39,10 @@
 
   Todos los integrantes del equipo podrán modificar tanto la documentación como el código, siempre y cuando se le notifique al resto del equipo de dichos cambios.
 
-### Riesgos:
-- Annya Verduzco 
-- Juan Díaz 
-- Daniel Yamamoto
-- Leonardo Morales
-- Héctor Noyola
+### Riesgos: 
+- Juan Díaz
 
-  Todos los integrantes del equipo podrán modificar tanto la documentación como el código, siempre y cuando se le notifique al resto del equipo de dichos cambios.
+  El encargado de riesgos es responsable de analizar los posibles riesgos que se puedan ir encontrando a lo largo del proyecto, así como también es responsabilidad de dicha persona en proponer soluciones para poder mitigarlos.
 
 ### Revisión de estándares:
 - Annya Verduzco 
