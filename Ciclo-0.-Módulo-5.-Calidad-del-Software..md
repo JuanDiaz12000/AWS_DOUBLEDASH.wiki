@@ -44,7 +44,7 @@ Para terminar, el formato C18 será únicamente para los defectos. Estos serán 
 
 Se tendrá una tabla de referencia para asignar un número a los defectos.
 
-![Tabla de Referencia para Asignación de Defectos](https://drive.google.com/file/d/1XklgmQ3XbYGfAVpbvJM2zVGDELu-NoQb/preview)
+![Tabla de Referencia para Asignación de Defectos](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/tablita.png)
 
 Para cada uno de los defectos, se llenará un apartado que contiene los siguientes campos:
 * Fecha
