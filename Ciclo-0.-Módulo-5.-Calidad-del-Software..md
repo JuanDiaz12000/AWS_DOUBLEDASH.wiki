@@ -52,7 +52,7 @@ Para cada uno de los defectos, se llenará un apartado que contiene los siguient
 * Tipo
 * Inyectado en
 * Identificado en
-* Tiempo empleado para su correción
+* Tiempo empleado para su corrección
 
 Habiendo completado estos tres formatos, se subirán en un único archivo de Excel a una carpeta en Drive, la cual estará dividida por áreas que conforman al proyecto (interfaces gráficas, pantallas, etc). En estas carpetas se almacenarán los timelogs y defectlogs de cada uno de los miembros del equipo de desarrollo. Los timelogs se entregarán al terminar una sección del proyecto, o si es una sección más grande, una vez a la semana. 
 
