@@ -1,5 +1,4 @@
-# Módulo 5. Calidad del Software
- 
+
 Para los timelog y defectlog del equipo de desarrollo, se tomará como base las rúbricas establecidas por el estándar Personal Software Process (PSP). Ambos logs en combinación se llenarán utilizando los formatos C16, C14 y C18.
 
 La cabecera del formato C16 estará compuesta por los siguientes elementos:
