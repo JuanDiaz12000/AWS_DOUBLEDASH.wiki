@@ -6,7 +6,11 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Annya 
 
 ### Timelog
 
+![Timelog de Annya Verduzco](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogAnny.png)
+
 ### Defectlog
+
+![Defectlog de Annya Verduzco](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogAnny.png)
 
 
 ## Timelog y Defectlog Daniel Yamamoto
@@ -15,7 +19,12 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Daniel
 
 ### Timelog
 
+![Timelog de Daniel Yamamoto](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogDanniel.png)
+
+
 ### Defectlog
+
+![Defectlog de Daniel Yamamoto](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogDaniel.png)
 
 ## Timelog y Defectlog Héctor Noyola
 
@@ -23,7 +32,12 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Hécto
 
 ### Timelog
 
+![Timelog de Héctor Noyola](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogHector.png)
+
 ### Defectlog
+
+![Defectlog de Héctor Noyola](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogHector.png)
+
 
 ## Timelog y Defectlog Juan Díaz
 
@@ -31,7 +45,11 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Juan D
 
 ### Timelog
 
+![Timelog de Juan Díaz](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogJuan.png)
+
 ### Defectlog
+
+![Defectlog de Juan Díaz](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogJuan.png)
 
 ## Timelog y Defectlog Leonardo Morales
 
@@ -39,4 +57,8 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Leonar
 
 ### Timelog
 
+![Timelog de Leonardo Morales](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogJuan.png)
+
 ### Defectlog
+
+![Defectlog de Leonardo Morales](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogJuan.png)
