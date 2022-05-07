@@ -8,7 +8,7 @@ A continuación se muestras los diferentes checklist:
 
 ### CheckList Diseño
 
-![](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/CheckListDiseño.png)
+![](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/CheckListDise%C3%B1o.png)
 
 ### CheckList Codificación
 
