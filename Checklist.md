@@ -1,4 +1,4 @@
-A través del siguiente enlace se puede acceder a los diferentes CheckList del Equipo Front-end 1: [Checklist del Equipo Front-end 1](https://docs.google.com/spreadsheets/d/1sTfYkAkhbz30UzoCq2kd0SUZsFt5i6h8/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true)
+A través del siguiente enlace se puede acceder a los diferentes CheckList del Equipo Front-end 1: [Checklists del Equipo Front-end 1](https://drive.google.com/drive/folders/1r_H-MmToeYq28C--kzCJ3e6BhMdihy53)
 
 A continuación se muestras los diferentes checklist:
 
