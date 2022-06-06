@@ -12,13 +12,13 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Annya 
 
 ![Defectlog de Annya Verduzco del Ciclo 1](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogAnny.png)
 
-A través del siguiente enlace se puede acceder al Timelog y Defectlog de Annya Verduzco del Ciclo 2: [Timelog y Defectlog de Annya Verduzco del Ciclo 2](https://docs.google.com/spreadsheets/d/1OnF7qOsMQg7n4T5SwMzOStwhT1ZV4MFY/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true) 
+A través del siguiente enlace se puede acceder al Timelog y Defectlog de Annya Verduzco del Ciclo 2 y 3: [Timelog y Defectlog de Annya Verduzco del Ciclo 2](https://docs.google.com/spreadsheets/d/1OnF7qOsMQg7n4T5SwMzOStwhT1ZV4MFY/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true) 
 
-### Timelog Ciclo 2
+### Timelog Ciclo 2 y 3
 
 ![Timelog de Annya Verduzco del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogAnny2.png)
 
-### Defectlog Ciclo 2
+### Defectlog Ciclo 2 y 3
 
 ![Defectlog de Annya Verduzco del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogAnny2.png)
 
@@ -36,14 +36,14 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Daniel
 
 ![Defectlog de Daniel Yamamoto del Ciclo 1](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogDaniel.png)
 
-A través del siguiente enlace se puede acceder al Timelog y Defectlog de Daniel Yamamoto del Ciclo 2: [Timelog y Defectlog de Daniel Yamamoto del Ciclo 2](https://docs.google.com/spreadsheets/d/1BO3044ODVMfTQWM5TWU2t4kMglMOvfIU/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true)
+A través del siguiente enlace se puede acceder al Timelog y Defectlog de Daniel Yamamoto del Ciclo 2 y 3: [Timelog y Defectlog de Daniel Yamamoto del Ciclo 2](https://docs.google.com/spreadsheets/d/1BO3044ODVMfTQWM5TWU2t4kMglMOvfIU/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true)
 
-### Timelog Ciclo 2
+### Timelog Ciclo 2 y 3
 
 ![Timelog de Daniel Yamamoto del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogDaniel2.png)
 
 
-### Defectlog Ciclo 2
+### Defectlog Ciclo 2 y 3
 
 ![Defectlog de Daniel Yamamoto del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogDaniel2.png)
 
@@ -59,13 +59,13 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Hécto
 
 ![Defectlog de Héctor Noyola del Ciclo 1](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogTote.png)
 
-A través del siguiente enlace se puede acceder al Timelog y Defectlog de Héctor Noyola del Ciclo 2: [Timelog y Defectlog de Héctor Noyola del Ciclo 2](https://docs.google.com/spreadsheets/d/1UPi-p5lpPF_Sh2JX3_nR7F43lgQmLiNL/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true) 
+A través del siguiente enlace se puede acceder al Timelog y Defectlog de Héctor Noyola del Ciclo 2 y 3: [Timelog y Defectlog de Héctor Noyola del Ciclo 2](https://docs.google.com/spreadsheets/d/1UPi-p5lpPF_Sh2JX3_nR7F43lgQmLiNL/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true) 
 
-### Timelog Ciclo 2
+### Timelog Ciclo 2 y 3
 
 ![Timelog de Héctor Noyola del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogTote2.png)
 
-### Defectlog Ciclo 2
+### Defectlog Ciclo 2 y 3
 
 ![Defectlog de Héctor Noyola del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogTote2.png)
 
@@ -82,13 +82,13 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Juan D
 
 ![Defectlog de Juan Díaz del Ciclo 1](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogJuan.png)
 
-A través del siguiente enlace se puede acceder al Timelog y Defectlog de Juan Díaz del Ciclo 2: [Timelog y Defectlog de Juan Díaz del Ciclo 2](https://docs.google.com/spreadsheets/d/1YdYLSXqq4o7uBMqcsOo6dKXlHyK8k0_E/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true) 
+A través del siguiente enlace se puede acceder al Timelog y Defectlog de Juan Díaz del Ciclo 2 y 3: [Timelog y Defectlog de Juan Díaz del Ciclo 2](https://docs.google.com/spreadsheets/d/1YdYLSXqq4o7uBMqcsOo6dKXlHyK8k0_E/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true) 
 
-### Timelog Ciclo 2
+### Timelog Ciclo 2 y 3
 
 ![Timelog de Juan Díaz del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogJuan2.png)
 
-### Defectlog Ciclo 2
+### Defectlog Ciclo 2 y 3
 
 ![Defectlog de Juan Díaz del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogJuan2.png)
 
@@ -104,12 +104,12 @@ A través del siguiente enlace se puede acceder al Timelog y Defectlog de Leonar
 
 ![Defectlog de Leonardo Morales del Ciclo 1](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogLeo.png)
 
-A través del siguiente enlace se puede acceder al Timelog y Defectlog de Leonardo Morales del Ciclo 2: [Timelog y Defectlog de Leonardo Morales del Ciclo 2](https://docs.google.com/spreadsheets/d/1SzepNHRmcBMWk0xMV0SLXGBkaTSDQwOy/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true)
+A través del siguiente enlace se puede acceder al Timelog y Defectlog de Leonardo Morales del Ciclo 2 y 3: [Timelog y Defectlog de Leonardo Morales del Ciclo 2](https://docs.google.com/spreadsheets/d/1SzepNHRmcBMWk0xMV0SLXGBkaTSDQwOy/edit?usp=sharing&ouid=115710904916800091657&rtpof=true&sd=true)
 
-### Timelog Ciclo 2
+### Timelog Ciclo 2 y 3
 
 ![Timelog de Leonardo Morales del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/TimeLogLeo2.png)
 
-### Defectlog Ciclo 2
+### Defectlog Ciclo 2 y 3
 
-![Defectlog de Leonardo Morales del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLeo2.png)
+![Defectlog de Leonardo Morales del Ciclo 2](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/DefectLogLeo2.png)
