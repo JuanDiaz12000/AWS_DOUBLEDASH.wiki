@@ -32,3 +32,44 @@
 | (null, null)                             | ---            | 5, 14            | Error  |
 | (paola.diaz@aws.com, null)               | 1              | 14               | Error  |
 | (null, holaMund0@)                       | 8              | 5                | Error  |
+
+# Pantalla Supervisor Information
+
+![Pantalla de Supervisor Information](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/PantallaSupervisorInformation.png)
+
+## Clases de Equivalencia
+
+| Condición de entrada  | Clases de equivalencia válidas                      | Clases de equivalencia inválidas     |
+|-----------------------|-----------------------------------------------------|--------------------------------------|
+| ID del                | 1. Número de 4 mayor a 0000 y menor o igual a 9999  | 2. Número menor a 4 dígitos          |
+| supervisor            |                                                     | 3. Número mayor a 9999               |
+|                       |                                                     | 4. Número 0000                       |
+|                       |                                                     | 5. Número negativo                   |
+|                       |                                                     | 6. No es número                      |
+|                       |                                                     | 7. Cadena nula                       |
+| Nombre del supervisor | 8. Cadena de 20 caracteres                          | 9. Cadena mayor a 20 caracteres      |
+|                       |                                                     | 10. Cadena menor a 5 caracteres      |
+|                       |                                                     | 11. (7)                              |
+|                       |                                                     | 12. Cadena con caracteres especiales |
+|                       |                                                     | 13. Cadena con números               |
+| Número de llamadas    | 14. (1)                                             | 15. (2), (3), (4), (5), (6), (7)     |
+| Email                 | 16. Cadena alfanumérica de 25 caracteres            | 17. Cadena mayor a 25 caracteres     |
+|                       |                                                     | 18. Contener @ y dominio             |
+|                       |                                                     | 19. (7)                              |
+| Status                | 20. Seleccionar una opción “activo” o “inactivo”    | 21. No seleccionar ninguna opción    |
+| Supervisor            | 22. Seleccionar un supervisor                       | 23. (21)                             |
+| salvar                | 24. Guardar los cambios                             | 25. No tener completo el formulario  |
+| delete                | 26. Borrar los cambios                              | 27. El formulario este vacío         |
+| add                   | 28. Agregar agentes                                 | 29. (25), (27)                       |
+
+## Casos de Prueba
+
+| Caso de prueba                                                             | Clases válidas       | Clases inválidas  | Salida |
+|----------------------------------------------------------------------------|----------------------|-------------------|--------|
+| (100, Héctor Noyola, 500, hector.noyola@gmail.com, activo, Juan Díaz)      | 1, 8, 14, 16, 20, 22 | ---               | P1     |
+| (117, Anny Verduzco, 200, anny.vzco@gmail.com, inactivo, Leonardo Morales) | 1, 8, 14, 16, 20, 22 | ---               | P2     |
+| (null, Juan Díaz, null, juan.diaz@gmail.com, null, Yusdivia Molina)        | 8, 16, 22            | 7, 21             | Error  |
+| (null, null, null, null, null, null)                                       | ---                  | 7, 11, 18, 21, 23 | Error  |
+| (1, Marcia Lechuga, 300, marcia.lechuga, activo, Juan Díaz)                | 1, 8, 14, 20, 22     | 18                | Error  |
+| (1524, Paola Díaz, 640, paola.diaz@gmail.com, activo, Yusdivia Molina)     | 1, 8, 14, 16, 20, 22 | ---               | P3     |
+| (500, Adriana López, null, adriana.lopez@gmail, null, null)                | 1, 8, 16             | 18, 21, 23        | Error  |
