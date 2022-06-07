@@ -19,3 +19,16 @@
 |                      |                                         | 13. Cadena que no contenga por lo menos un carácter en minúscula   |
 |                      |                                         | 14. (4), (5)                                                       |
 | Log In               | 15. Dar clic en el botón                | 16. No dar clic                                                    |
+
+## Casos de Prueba
+
+| Caso de prueba                           | Clases válidas | Clases inválidas | Salida |
+|------------------------------------------|----------------|------------------|--------|
+| (daniel.yamamoto@aws.com, Helloworld1!)  | 1, 8           | ---              | P1     |
+| (hector.noyola@aws.com, Holamundo1234%)  | 1, 8           | ---              | P2     |
+| (juan_diaz, HiEveryone0)                 | ---            | 7, 10            | Error  |
+| (leonardo.morales, h0laMund0*)           | 8              | 7                | Error  |
+| (annya.verduzco@aws.com, Hellomundo123.) | 1, 8           | ---              | P3     |
+| (null, null)                             | ---            | 5, 14            | Error  |
+| (paola.diaz@aws.com, null)               | 1              | 14               | Error  |
+| (null, holaMund0@)                       | 8              | 5                | Error  |
