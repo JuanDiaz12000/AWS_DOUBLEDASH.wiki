@@ -73,3 +73,62 @@
 | (1, Marcia Lechuga, 300, marcia.lechuga, activo, Juan Díaz)                | 1, 8, 14, 20, 22     | 18                | Error  |
 | (1524, Paola Díaz, 640, paola.diaz@gmail.com, activo, Yusdivia Molina)     | 1, 8, 14, 16, 20, 22 | ---               | P3     |
 | (500, Adriana López, null, adriana.lopez@gmail, null, null)                | 1, 8, 16             | 18, 21, 23        | Error  |
+
+# Pantalla Add user 
+
+![Pantalla de Add User](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/PantallaAddUser.png)
+
+## Clases de Equivalencia
+
+| Condición de entrada | Clases de equivalencia válidas                           | Clases de equivalencia inválidas                                |
+|----------------------|----------------------------------------------------------|-----------------------------------------------------------------|
+| Nombre               | 1. Cadena alfanumérica de máximo 40 caracteres           | 2. Cadena de más de 25 caracteres                               |
+|                      |                                                          | 3. Cadena de caracteres especiales                              |
+|                      |                                                          | 4. Cadena de solo dígitos                                       |
+|                      |                                                          | 5. Cadena de menos de 15 caracteres                             |
+|                      |                                                          | 6. Cadena nula                                                  |
+| Correo electrónico   | 7. Cadena alfanumérica de máximo 64 caracteres           | 8. Cadena de más de 64 caracteres                               |
+|                      |                                                          | 9. Cadena de menos de 12 caracteres                             |
+|                      |                                                          | 10. (3)                                                         |
+|                      |                                                          | 11. (4)                                                         |
+|                      |                                                          | 12. (5)                                                         |
+|                      |                                                          | 13. Cadena sin dominio                                          |
+|                      |                                                          | 14. Cadena de solo letras                                       |
+| Contraseña           | 15. Cadena alfanumérica de máximo 15 caracteres          | 16.Cadena de menos de 15 caracteres                             |
+|                      | 17. Incluye números                                      | 18. Cadena de más de 15 caracteres                              |
+|                      | 19. Incluye combinación de letras mayúscula y minúsculas | 20. (3)                                                         |
+|                      | 21. Contiene caracteres especiales                       | 22. (4)                                                         |
+|                      |                                                          | 23. (5)                                                         |
+|                      |                                                          | 24. (13)                                                        |
+|                      |                                                          | 25. Contiene signos de interrogación o dos puntos               |
+|                      |                                                          | 26. Contiene espacios                                           |
+|                      |                                                          |                                                                 |
+| Confirmar contraseña | 27. La contraseña es la misma que la antes descrita      | 28.No contiene los mismos caracteres que la contraseña descrita |
+| Rol                  | 29. Selecciona un rol                                    | 30. No existe selección                                         |
+| Supervisor           | 31. Selecciona supervisor                                | 32. No selecciona ningún supervisor                             |
+| Enviar               | 33. Todos los campos se encuentran contestados           | 34. Faltan campos por contestar                                 |
+
+## Casos de Prueba
+
+| Caso de prueba                                                 | Clases válidas    | Clases inválidas | Salida |
+|----------------------------------------------------------------|-------------------|------------------|--------|
+| (“Héctor Noyola”, “Tote”, 20,                                  | 1, 6, 11, 18, 23, | ---              | P1     |
+| “totenoyola@hotmail.com”, “pa$$w0rd_2022”,                     | 19, 36, 41        |                  |        |
+| “pa$$w0rd_2022”,“agente”, “Juan Díaz”)                         |                   |                  |        |
+| (“Annya Verduzco”, “annyvzco”                                  | 1, 6, 11, 18, 23, | ---              | P2     |
+| 23, “annyvzco@hotmail.com”,                                    | 19, 36, 41        |                  |        |
+| “Fresita_99”, “Fresita_99”, “manager”, “Daniel Lara”)          |                   |                  |        |
+| (“Daniel Yamamoto                                              | 1, 6, 11, 18, 23, | ---              | P3     |
+| “danieloyamamoto” 24,                                          | 19, 36, 41        |                  |        |
+| “danlarayama@hotmail.com”,                                     |                   |                  |        |
+| “l1monesAzules_97”, “l1monesAzules_97”,“supervisor”, “Leonardo |                   |                  |        |
+| Morales”)                                                      |                   |                  |        |
+| (“Daniel Yamamoto                                              | ---               | 34               | Error  |
+| “danieloyamamoto” 24,                                          |                   |                  |        |
+| “danlarayama@hotmail.com”,                                     |                   |                  |        |
+| “l1monesAzules_97”,                                            |                   |                  |        |
+| “Fresita_99”, “supervisor”, “Leonardo Morales”)                |                   |                  |        |
+| (“Anny4 Verduzco”, “annyvzco”                                  | ---               | 3, 19, 27        | Error  |
+| 23, “annyvzcohotmail.com”,                                     |                   |                  |        |
+| “Fresita99”, “Fresita99”,                                      |                   |                  |        |
+| “manager”, “Daniel Lara”)                                      |
