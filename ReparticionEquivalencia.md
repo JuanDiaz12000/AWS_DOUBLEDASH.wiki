@@ -110,10 +110,12 @@
 
 ## Casos de Prueba
 
-| Caso de prueba                                                                                                                                | Clases válidas               | Clases inválidas | Salida |
-|-----------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|------------------|--------|
-| (“Héctor Noyola”, “Tote”, 20, “totenoyola@hotmail.com”, “pa$$w0rd_2022”, “pa$$w0rd_2022”,“agente”, “Juan Díaz”)                               | 1, 6, 11, 18, 23, 19, 36, 41 | ---              | P1     |
-| (“Annya Verduzco”, “annyvzco”, 23, “annyvzco@hotmail.com”, “Fresita_99”, “Fresita_99”, “manager”, “Daniel Lara”)                              | 1, 6, 11, 18, 23, 19, 36, 41 | ---              | P2     |
-| (“Daniel Yamamoto, “danieloyamamoto” 24, “danlarayama@hotmail.com”,  “l1monesAzules_97”, “l1monesAzules_97”,“supervisor”, “Leonardo Morales”) | 1, 6, 11, 18, 23, 19, 36, 41 | ---              | P3     |
-| (“Daniel Yamamoto“, danieloyamamoto”, 24, “danlarayama@hotmail.com”, “l1monesAzules_97”, “Fresita_99”, “supervisor”, “Leonardo Morales”)      | ---                          | 34               | Error  |
-| (“Annya Verduzco”, “annyvzco”, 23, “annyvzcohotmail.com”, “Fresita99”, “Fresita99”, “manager”, “Daniel Lara”)                                 | ---                          | 3, 19, 27        | Error  |
+| Caso de prueba                                                                                                                                | Clases válidas               | Clases inválidas  | Salida |
+|-----------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-------------------|--------|
+| (“Héctor Noyola”, “Tote”, 20, “totenoyola@hotmail.com”, “pa$$w0rd_2022”, “pa$$w0rd_2022”,“agente”, “Juan Díaz”)                               | 1, 6, 11, 18, 23, 19, 36, 41 | ---               | P1     |   |
+| (“Annya Verduzco”, “annyvzco”, 23, “annyvzco@hotmail.com”, “Fresita_99”, “Fresita_99”, “manager”, “Daniel Lara”)                              | 1, 6, 11, 18, 23, 19, 36, 41 | ---               | P2     |   |
+| (“Daniel Yamamoto, “danieloyamamoto” 24, “danlarayama@hotmail.com”,  “l1monesAzules_97”, “l1monesAzules_97”,“supervisor”, “Leonardo Morales”) | 1, 6, 11, 18, 23, 19, 36, 41 | ---               | P3     |   |
+| (“Daniel Yamamoto“, danieloyamamoto”, 24, “danlarayama@hotmail.com”, “l1monesAzules_97”, “Fresita_99”, “supervisor”, “Leonardo Morales”)      | ---                          | 34                | Error  |   |   |
+| (“Annya Verduzco”, “annyvzco”, 23, “annyvzcohotmail.com”, “Fresita99”, “Fresita99”, “manager”, “Daniel Lara”)                                 | ---                          | 3, 19, 27         | Error  |
+| “(“Héctor Arturo Noyola Mondragón”, “”, 101, “totenoyola@hotmailcom”, “pa$$w0rd_2022”, “pa$$w0rd2022”, “”, “Juan Díaz”)”                      | ---                          | 2, 10, 20, 34, 40 | Error  |
+
