@@ -119,3 +119,32 @@
 | (“Annya Verduzco”, “annyvzco”, 23, “annyvzcohotmail.com”, “Fresita99”, “Fresita99”, “manager”, “Daniel Lara”)                                 | ---                          | 3, 19, 27         | Error  |
 | (“Héctor Arturo Noyola Mondragón”, “”, 101, “totenoyola@hotmailcom”, “pa$$w0rd_2022”, “pa$$w0rd2022”, “”, “Juan Díaz”)                      | ---                          | 2, 10, 20, 34, 40 | Error  |
 
+# Pantalla Video Search 
+
+![Pantalla de Video Search](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/PantallaVideoSearch.png)
+
+## Clases de Equivalencia
+
+| Condición de entrada | Clases de equivalencia válidas                 | Clases de equivalencia inválidas                         |
+|----------------------|------------------------------------------------|----------------------------------------------------------|
+| Fecha inicial        | 1. Selecciona una fecha                        | 2. No selecciona una fecha                               |
+|                      |                                                | 3. Selecciona una fecha futura a la fecha final          |
+| Fecha    final       | 4. (1)                                         | 5. (2)                                                   |
+|                      |                                                | 6. Selecciona una fecha más antigua que la fecha inicial |
+| Usuario              | 7. Selecciona un usuario                       | 8. No selecciona ningún usuario                          |
+| Categoría del tag    | 9. Selecciona al menos una categoría           | 10. No selecciona ninguna categoría                      |
+| Tag                  | 11. Selecciona al menos un tag                 | 12. No selecciona ningún tag                             |
+| Search               | 13. Todos los campos se encuentran contestados | 14. Faltan campos por contestar                          |
+| Order by             | 15. Selecciona un ordenamiento                 | 16. No selecciona ningún tipo de ordenamiento            |
+
+## Casos de Prueba
+
+| Caso de prueba                                                                      | Clases válidas         | Clases inválidas        | Salida |
+|-------------------------------------------------------------------------------------|------------------------|-------------------------|--------|
+| (23/06/2022, 30/06/2022, Daniel, Ventas, Devolución, Default)                       | 1, 4, 7, 9, 11, 13, 15 | ---                     | P1     |
+| (null, null, null, null, null, null)                                                | ---                    | 2, 5, 8, 10, 12, 14, 16 | Error  |
+| (30/06/2022, 23/06/2022, Annya, Ventas, Devolución, Default)                        | 7, 9, 11, 15           | 3, 6                    | Error  |
+| (23/06/2022, 30/06/2022, Héctor, Ventas, null, Default)                             | 1, 4, 7, 9, 13         | 12, 14                  | Error  |
+| (23/06/2022, 30/06/2022, Juan, Servicio al cliente, Producto dañado, Menor a mayor) | 1, 4, 7, 9, 11, 13, 15 | ---                     | P2     |
+| (23/06/2022, 30/06/2022, Paola, Paquetería, Mal embalaje, Default)                  | 1, 4, 7, 9, 11, 13, 15 | ---                     | P3     |
+| (23/06/2022, 30/06/2022, null, Servicio al cliente, null, Mayor a menor)            | 1, 4, 9, 15            | 8, 12, 14               | Error  |
