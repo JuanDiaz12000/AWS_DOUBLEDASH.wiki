@@ -7,17 +7,17 @@ A continuación se muestran el diseño de los diferentes casos de prueba. A trav
 
 ## Statistics Dashboard
 
-![Diseño de Casos de Prueba de Statistics Dashboard](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/StatisticsDashboardExcel.png))
+![Diseño de Casos de Prueba de Statistics Dashboard](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/StatisticsDashboardExcel.png)
 
 ## User Administration
 
-![Diseño de Casos de Prueba de User Administration](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/UserAdministrationExcel.png))
+![Diseño de Casos de Prueba de User Administration](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/UserAdministrationExcel.png)
 
 ## Video Search
 
-![Diseño de Casos de Prueba de Video Search](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/VideoSearchExcel.png))
+![Diseño de Casos de Prueba de Video Search](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/VideoSearchExcel.png)
 
 ## Supervisor Administration
 
-![Diseño de Casos de Prueba de Supervisor Administration](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/SupervisorAdministrationExcel.png))
+![Diseño de Casos de Prueba de Supervisor Administration](https://github.com/JuanDiaz12000/AWS_DOUBLEDASH/blob/main/SupervisorAdministrationExcel.png)
 
